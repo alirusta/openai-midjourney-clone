@@ -1,5 +1,5 @@
 # openai-midjourney-clone
-introducing myself to new things and deepening my understanding for react with this MERN project. 🖖🏻👽
+introducing myself to new things and deepening my understanding. 🖖🏻👽
 
 # notes
 - cloudinary can suck my nags
